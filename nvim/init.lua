@@ -100,6 +100,9 @@ if os.is_windows then
 	vim.o.shellxquote = ""
 end
 
+-- Change terminal cursor to a blinking line (vertical bar) in terminal insert mode
+vim.opt.guicursor:append("t:ver25-blinkon500-blinkoff500-TermCursor")
+
 -- Sets how neovim will display certain whitespace characters in the editor.
 --  See `:help 'list'`
 --  and `:help 'listchars'`
