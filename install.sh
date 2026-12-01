@@ -54,6 +54,7 @@ main() {
   link_file "$repo/antigravity/GEMINI.md" "$HOME/.gemini/GEMINI.md"
   link_dir "$repo/antigravity/rules" "$HOME/.gemini/config/rules"
   link_dir "$repo/antigravity/skills" "$HOME/.gemini/config/skills"
+  link_dir "$repo/antigravity/skills" "$HOME/.claude/skills"
 }
 
 if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
