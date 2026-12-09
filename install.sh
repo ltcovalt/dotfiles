@@ -53,8 +53,10 @@ main() {
   link_file "$repo/prettier/prettierrc.json" "$HOME/.prettierrc.json"
   link_file "$repo/antigravity/GEMINI.md" "$HOME/.gemini/GEMINI.md"
   link_dir "$repo/antigravity/rules" "$HOME/.gemini/config/rules"
-  link_dir "$repo/antigravity/skills" "$HOME/.gemini/config/skills"
-  link_dir "$repo/antigravity/skills" "$HOME/.claude/skills"
+  # one skills folder for every agent; ~/.agents/skills covers codex, cursor, copilot, windsurf and gemini cli
+  link_dir "$repo/agents/skills" "$HOME/.agents/skills"
+  link_dir "$repo/agents/skills" "$HOME/.gemini/config/skills"
+  link_dir "$repo/agents/skills" "$HOME/.claude/skills"
 }
 
 if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
