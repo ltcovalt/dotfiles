@@ -51,8 +51,10 @@ main() {
 
   link_dir "$repo/nvim" "$HOME/.config/nvim"
   link_file "$repo/prettier/prettierrc.json" "$HOME/.prettierrc.json"
-  link_file "$repo/antigravity/GEMINI.md" "$HOME/.gemini/GEMINI.md"
-  link_dir "$repo/antigravity/rules" "$HOME/.gemini/config/rules"
+  # one global instructions file for every agent
+  link_file "$repo/agents/AGENTS.md" "$HOME/.claude/CLAUDE.md"
+  link_file "$repo/agents/AGENTS.md" "$HOME/.codex/AGENTS.md"
+  link_file "$repo/agents/AGENTS.md" "$HOME/.gemini/GEMINI.md"
   # one skills folder for every agent; ~/.agents/skills covers codex, cursor, copilot, windsurf and gemini cli
   link_dir "$repo/agents/skills" "$HOME/.agents/skills"
   link_dir "$repo/agents/skills" "$HOME/.gemini/config/skills"

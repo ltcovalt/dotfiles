@@ -50,8 +50,10 @@ $repo = $PSScriptRoot
 
 Link-Dir "$repo\nvim" "$env:LOCALAPPDATA\nvim"
 Link-File "$repo\prettier\prettierrc.json" "$env:USERPROFILE\.prettierrc.json"
-Link-File "$repo\antigravity\GEMINI.md" "$env:USERPROFILE\.gemini\GEMINI.md"
-Link-Dir "$repo\antigravity\rules" "$env:USERPROFILE\.gemini\config\rules"
+# one global instructions file for every agent
+Link-File "$repo\agents\AGENTS.md" "$env:USERPROFILE\.claude\CLAUDE.md"
+Link-File "$repo\agents\AGENTS.md" "$env:USERPROFILE\.codex\AGENTS.md"
+Link-File "$repo\agents\AGENTS.md" "$env:USERPROFILE\.gemini\GEMINI.md"
 # one skills folder for every agent; ~/.agents/skills covers codex, cursor, copilot, windsurf and gemini cli
 Link-Dir "$repo\agents\skills" "$env:USERPROFILE\.agents\skills"
 Link-Dir "$repo\agents\skills" "$env:USERPROFILE\.gemini\config\skills"
