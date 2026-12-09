@@ -12,8 +12,8 @@ description: >-
 # Handoff (Save Session Context Across Machines)
 
 Invoking `/handoff` counts as explicit user approval to pull, commit, and push
-the `agent-context` repository. It does **not** auto-push active project code
-repositories unless the user also invokes `/ship`.
+the `agent-context` repository. It does **not** push active project code
+repositories unless the user also asks to push them.
 
 Handoffs use a **baton-pass** model: each handoff is stored in its own
 `handoffs/<project>/<slug>/` folder so multiple disparate tasks can coexist
@@ -118,4 +118,4 @@ by `/handoff`.
      any synced artifacts pushed to `agent-context`.
    - If any active workspace code repository has **uncommitted changes** or
      **unpushed commits**, highlight them clearly and ask if the user wants to
-     run `/ship` (or push a `wip/...` branch) before leaving this machine.
+     push them (or a `wip/...` branch) before leaving this machine.
