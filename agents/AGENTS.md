@@ -20,3 +20,14 @@ disagree.
   repository's validation and commit rules, then push every unpushed commit in the active
   repositories, and report what went where.
 - Never force-push, rewrite pushed history, or move a pushed tag unless I ask for exactly that.
+
+## Planning Context (slidercad, slidercad-models, code-cad)
+
+When working in `slidercad`, `slidercad-models` or `code-cad`, the private `agent-context`
+repository (checked out beside them) holds the current plans and strategy. Without being asked:
+
+- Before answering what to work on next, starting planned work, or making a design decision, read
+  `agent-context/AGENTS.md`, the project's `PLANS.md` (*Up next*, *Needs Luke*) and any relevant
+  `strategy/` doc. Check plans against git before trusting them.
+- Keep `PLANS.md` current as `agent-context/AGENTS.md` describes.
+- Never copy `agent-context` content into the product repositories.
