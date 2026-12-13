@@ -1,2 +1,5 @@
 # skills Claude Code syncs from your claude.ai account; regenerated automatically
 agents/skills/synced/
+
+# the slidercad-modeling skill SliderCAD installs and refreshes itself
+agents/skills/slidercad-modeling/
